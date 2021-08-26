@@ -43,4 +43,41 @@ Notes from your standups from week 1 go here.
 * c.	none
 ## Thursday Standup
 
+### a.	What did you accomplish yesterday?
+### b.	What do you plan on working on today?
+### c.	What roadblocks are you facing?
+### Nick Knapp
+### a.	completed the first 8 steps of the git immersion tutorial, read the ‘How To Do Well in QC’ document
+### b.	finish the git immersion tutorial 
+### c.	none
+### Abraham Diallo
+### a.	went through code, practiced git
+### b.	take notes, focus on class
+### c.	joining zoom
+### SaBrittany Angelle
+### a.	worked on hackerrank challenge, studied arrays and for loops, made flash cards
+### b.	do more research and watch recordings to understand to-do list app
+### c.	could not solve the hackerrank challenge yesterday
+### Andy Xue
+### a.	made own feature in to-do app
+### b.	learn about HTML
+### c.	issues with Scanner class in to-do app
+### Bannon Smith
+### a.	hackerrank challenge, to-do app line by line
+### b.	will make flash cards
+### c.	none
+### Shailendra Nain
+### a.	learned about github, branches, push, pull
+### b.	study to-do app, review everything
+### c.	none
+### Dylan Wilson
+### a.	improved understanding of for loops, enhanced for loops
+### b.	will access to-do app
+### c.	none
+### That Ton
+### a.	learned about SDLC, hackkerrank challenge
+### b.	take notes about HTML and SQL, learn about to-do app
+### c.	none
+
+
 ## Friday Standup
