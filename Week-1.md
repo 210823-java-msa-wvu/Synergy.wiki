@@ -43,74 +43,74 @@ Notes from your standups from week 1 go here.
 * c.	none
 ## Thursday Standup
 
-###### a.	What did you accomplish yesterday?
-###### b.	What do you plan on working on today?
-###### c.	What roadblocks are you facing?
-###### Nick Knapp
-###### a.	completed the first 8 steps of the git immersion tutorial, read the ‘How To Do Well in QC’ document
-###### b.	finish the git immersion tutorial 
-###### c.	none
-###### Abraham Diallo
-###### a.	went through code, practiced git
-###### b.	take notes, focus on class
-###### c.	joining zoom
-###### SaBrittany Angelle
+1. What did you accomplish yesterday?
+2. What do you plan on working on today?
+3. What roadblocks are you facing?
+###Nick Knapp
+1. completed the first 8 steps of the git immersion tutorial, read the ‘How To Do Well in QC’ document
+2. finish the git immersion tutorial 
+3. none
+###Abraham Diallo
+1. went through code, practiced git
+2. take notes, focus on class
+3. joining zoom
+###SaBrittany Angelle
 ###### a.	worked on hackerrank challenge, studied arrays and for loops, made flash cards
 ###### b.	do more research and watch recordings to understand to-do list app
 ###### c.	could not solve the hackerrank challenge yesterday
-###### Andy Xue
+###Andy Xue
 ###### a.	made own feature in to-do app
 ###### b.	learn about HTML
 ###### c.	issues with Scanner class in to-do app
-###### Bannon Smith
+###Bannon Smith
 ###### a.	hackerrank challenge, to-do app line by line
 ###### b.	will make flash cards
 ###### c.	none
-###### Shailendra Nain
+###Shailendra Nain
 ###### a.	learned about github, branches, push, pull
 ###### b.	study to-do app, review everything
 ###### c.	none
-###### Dylan Wilson
+###Dylan Wilson
 ###### a.	improved understanding of for loops, enhanced for loops
 ###### b.	will access to-do app
 ###### c.	none
-###### That Ton
-###### a.	learned about SDLC, hackkerrank challenge
-###### b.	take notes about HTML and SQL, learn about to-do app
-###### c.	none
+### That Ton
+   1.learned about SDLC, hackkerrank challenge
+   2.take notes about HTML and SQL, learn about to-do app
+   3.none
 
 
 ## Friday Standup
 
-- Nick Knapp
+###Nick Knapp
  - git immersion tutorial steps 9 through 16, studied client-server architecture and Java concepts
  - continue working on git immersion tutorial
  - none
-- Dylan Wilson
+###Dylan Wilson
  - studied SQL and SQL sublanguages
  - will study SQL
  - none
-- Abraham Diallo
+###Abraham Diallo
  - studied SQL and HTML
  - will study deeper, HTML and SQL
  - none
-- SaBrittany Angelle
+###SaBrittany Angelle
  - studied constructors, made flashcards
  - will study todo app
  - none
-- Andy Xue
+###Andy Xue
  - SQL, hackkerrank problems
  - will study SQL and HTML
  - none
-- That Ton
+###That Ton
  - studied OOP, method overloading, method overriding, for loop
  - take notes, make flash cards to prepare for QC
  - none
-- Shailendra Nain
+###Shailendra Nain
  - studied code
  - will work on SQL and HTML
  - none
-- Bannon Smith
+###Bannon Smith
  - flash cards for HTML, studied ToDo app
  - will study SQL and make flash cards
  - none
