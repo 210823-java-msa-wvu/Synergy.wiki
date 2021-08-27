@@ -81,3 +81,38 @@ Notes from your standups from week 1 go here.
 
 
 ## Friday Standup
+
+- Nick Knapp
+ - git immersion tutorial steps 9 through 16, studied client-server architecture and Java concepts
+ - continue working on git immersion tutorial
+ - none
+- Dylan Wilson
+ - studied SQL and SQL sublanguages
+ - will study SQL
+ - none
+- Abraham Diallo
+ - studied SQL and HTML
+ - will study deeper, HTML and SQL
+ - none
+- SaBrittany Angelle
+ - studied constructors, made flashcards
+ - will study todo app
+ - none
+- Andy Xue
+ - SQL, hackkerrank problems
+ - will study SQL and HTML
+ - none
+- That Ton
+ - studied OOP, method overloading, method overriding, for loop
+ - take notes, make flash cards to prepare for QC
+ - none
+- Shailendra Nain
+ - studied code
+ - will work on SQL and HTML
+ - none
+- Bannon Smith
+ - flash cards for HTML, studied ToDo app
+ - will study SQL and make flash cards
+ - none
+
+
