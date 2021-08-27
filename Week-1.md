@@ -14,31 +14,31 @@ Notes from your standups from week 1 go here.
 * a.	showed up on time, paid attention the entire time, read part of notes on ‘git’ from github
 * b.	finish reading notes on ‘git’
 * c.	none
-######Abraham Diallo
+###### Abraham Diallo
 * a.	successfully got his environment setup, read all the notes, reading Java prep and HTML prep
 * b.	plans on continuing reading
 * c.	none
-######SaBrittany Angelle
+###### SaBrittany Angelle
 * a.	successfully set up environment, reviewed notes 
 * b.	will review notes again
 * c.	none
-######Andy Xue
+###### Andy Xue
 * a.	reviewed OOP and Java basics
 * b.	review scrum, agile, waterfall methodologies
 * c.	none
-######Bannon Smith
+###### Bannon Smith
 * a.	reviewed Java basics
 * b.	try to build something today
 * c.	none
-######Shailendra Nain
+###### Shailendra Nain
 * a.	got a star on hackerrank
 * b.	will review notes
 * c.	none
-######Dylan Wilson
+###### Dylan Wilson
 * a.	took notes, reviewed notes
 * b.	will take notes and get better at taking notes, will check out hackerrank
 * c.	none
-######That Ton
+###### That Ton
 * a.	wrote first Java app, learned about Java, classes, objects, gitbash, pull requests, github
 * b.	will continue to take notes, will try to run todo app
 * c.	none
@@ -47,31 +47,31 @@ Notes from your standups from week 1 go here.
 1. What did you accomplish yesterday?
 2. What do you plan on working on today?
 3. What roadblocks are you facing?
-######Nick Knapp
+###### Nick Knapp
 1. completed the first 8 steps of the git immersion tutorial, read the ‘How To Do Well in QC’ document
 2. finish the git immersion tutorial 
 3. none
-######Abraham Diallo
+###### Abraham Diallo
 1. went through code, practiced git
 2. take notes, focus on class
 3. joining zoom
-######SaBrittany Angelle
+###### SaBrittany Angelle
 1. worked on hackerrank challenge, studied arrays and for loops, made flash cards
 2. do more research and watch recordings to understand to-do list app
 3. could not solve the hackerrank challenge yesterday
-######Andy Xue
+###### Andy Xue
 1. made own feature in to-do app
 2. learn about HTML
 3. issues with Scanner class in to-do app
-######Bannon Smith
+###### Bannon Smith
 1. hackerrank challenge, to-do app line by line
 2. will make flash cards
 3. none
-######Shailendra Nain
+###### Shailendra Nain
 1. learned about github, branches, push, pull
 2. study to-do app, review everything
 3. none
-######Dylan Wilson
+###### Dylan Wilson
 1. improved understanding of for loops, enhanced for loops
 2. will access to-do app
 3. none
@@ -83,35 +83,35 @@ Notes from your standups from week 1 go here.
 
 ## Friday Standup
 
-######Nick Knapp
+###### Nick Knapp
  - git immersion tutorial steps 9 through 16, studied client-server architecture and Java concepts
  - continue working on git immersion tutorial
  - none
-######Dylan Wilson
+###### Dylan Wilson
  - studied SQL and SQL sublanguages
  - will study SQL
  - none
-######Abraham Diallo
+###### Abraham Diallo
  - studied SQL and HTML
  - will study deeper, HTML and SQL
  - none
-######SaBrittany Angelle
+###### SaBrittany Angelle
  - studied constructors, made flashcards
  - will study todo app
  - none
-######Andy Xue
+###### Andy Xue
  - SQL, hackkerrank problems
  - will study SQL and HTML
  - none
-######That Ton
+###### That Ton
  - studied OOP, method overloading, method overriding, for loop
  - take notes, make flash cards to prepare for QC
  - none
-######Shailendra Nain
+###### Shailendra Nain
  - studied code
  - will work on SQL and HTML
  - none
-######Bannon Smith
+###### Bannon Smith
  - flash cards for HTML, studied ToDo app
  - will study SQL and make flash cards
  - none
