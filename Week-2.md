@@ -1,10 +1,11 @@
 # Standup
 
-## Monday, 8/30
-
 1.	What did you accomplish yesterday?
 2.	What do you plan on working on today?
 3.	What roadblocks are you facing?
+
+## Monday, 8/30
+
 ### Nick Knapp
 1.	studied HTML, JavaScript, HTTP
 2.	will study git and SQL
@@ -36,4 +37,39 @@
 ### That Ton
 1.	SDLC, Java, OOP, for loops
 2.	SQL, HTML, JavaScript
+3.	none 
+
+## Tuesday, 8/31
+
+### Nick Knapp
+1.	studied collections in Java, SDLC and SDLC methodologies
+2.	will study git and SQL
+3.	none
+### Abraham Diallo
+1.	sudied JavaScript all night long
+2.	study SQL, continue taking notes
+3.	none
+### SaBrittany Angelle
+1.	studied flash cards from week 1
+2.	take notes, make flash cards
+3.	none
+### Andy Xue
+1.	SQL practice problems, studied HTML, JS
+2.	study JS, Git
+3.	none
+### Bannon Smith
+1.	SQL, HTTP
+2.	Java
+3.	none
+### Shailendra Nain
+1.	SQL hackerrank, SDLC
+2.	SQL hackerrank, Java
+3.	none
+### Dylan Wilson
+1.	studied HTTP, HTML, hackkerrank
+2.	hackkerrank, HTTP, SQL
+3.	none
+### That Ton
+1.	hackkerrank SQL
+2.	finish hackerrank SQL
 3.	none 
