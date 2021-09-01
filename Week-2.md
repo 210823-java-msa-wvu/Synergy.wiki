@@ -73,3 +73,38 @@
 1.	hackkerrank SQL
 2.	finish hackerrank SQL
 3.	none 
+## Wednesday, 9/1
+
+### Nick Knapp
+1.	reviewed HTML and DOM
+2.	work on the assignment, start project zero
+3.	tests do not work in IntelliJ, getting error: "Process finished with exit code 1
+Class not found: "com.revature.eval.java.core.EvaluationServiceTest""
+### Abraham Diallo
+1.	SQL, HTTP
+2.	assignment
+3.	none
+### SaBrittany Angelle
+1.	Study Flashcards, Review HTTP Methods, Research reversing a string, Continue to complete assignment
+2. Research/take notes on Data Structures, Continue to take notes, Project 0
+3. no roadblocks
+### Andy Xue
+1.	assignment, collections API
+2.	reveiw notes on JS, HTTP
+3.	none
+### Bannon Smith
+1.	flashcards, did first 2 in the assignment, created flashcards for collections
+2.	practice Java
+3.	none
+### Shailendra Nain
+1.	assignment
+2. assignment
+3.	none
+### Dylan Wilson
+1.	reviewed HTML and HTTP methods
+2.	assignment
+3.	none
+### That Ton
+1.	assignment 
+2.	assignment 
+3.	none 
