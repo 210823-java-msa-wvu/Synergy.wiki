@@ -118,7 +118,9 @@ Class not found: "com.revature.eval.java.core.EvaluationServiceTest""
 3.	none
 
 ### Abraham Diallo
-- Not present
+1. SQL, HTTP, Java, assignment
+2. take notes, dive deeper with SQL
+3. no roadblocks
 ### SaBrittany Angelle
 1.	Started project 0, took notes
 2. work on project 0, make flashcards
