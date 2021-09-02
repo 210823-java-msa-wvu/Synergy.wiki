@@ -108,3 +108,38 @@ Class not found: "com.revature.eval.java.core.EvaluationServiceTest""
 1.	assignment 
 2.	assignment 
 3.	none 
+
+## Thursday, 9/2
+
+
+### Nick Knapp
+1.	worked on assignment 1, solved IntelliJ issue, started project 0
+2.	work on assignment and project 0
+3.	none
+
+### Abraham Diallo
+- Not present
+### SaBrittany Angelle
+1.	Started project 0, took notes
+2. work on project 0, make flashcards
+3. no roadblocks
+### Andy Xue
+1.	worked on assignment, reviewed SQL and HTML
+2.	begin working on project 0
+3.	string split method, putting strings in a map
+### Bannon Smith
+1.	flashcards on exceptions, Java basic concepts, coding
+2.	flashcards, think about starting assignment
+3.	none
+### Shailendra Nain
+1.	assignment
+2. assignment
+3.	none
+### Dylan Wilson
+1.	Scanner class, input validation
+2.	learn AWS, start assignment, study exceptions
+3.	none
+### That Ton
+1.	made flashcards 
+2.	start project 0
+3.	none 
