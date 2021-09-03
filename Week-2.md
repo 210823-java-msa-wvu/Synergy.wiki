@@ -145,3 +145,42 @@ Class not found: "com.revature.eval.java.core.EvaluationServiceTest""
 1.	made flashcards 
 2.	start project 0
 3.	none 
+
+## Friday, 9/3
+
+### Nick Knapp
+1.	worked on assignment 1
+2.	work on assignment and project 0
+3.	none
+
+### Abraham Diallo
+1. SQL, HTTP, assignment
+2. take notes, databases
+3. no roadblocks
+
+### SaBrittany Angelle
+1.	set up repository for project 0
+2. learn how to connect to JDBC
+3. no roadblocks
+
+### Andy Xue
+1.	worked on assignment and finished #10
+2.	begin working on project 0
+3.	stuck on project 0
+
+### Bannon Smith
+1.	flashcards, Java, SQL
+2.	deep dive session on Java
+3.	none
+### Shailendra Nain
+1.	assignment
+2. assignment
+3.	none
+### Dylan Wilson
+1.	Java videos
+2.	start assignment and project 0
+3.	none
+### That Ton
+1.	made flashcards about CSS and SQL, assignment #8,9,10 
+2.	start project 0, continue working on assignment
+3.	none 
