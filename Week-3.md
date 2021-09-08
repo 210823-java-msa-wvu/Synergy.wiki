@@ -45,3 +45,42 @@
 1. practiced coding JDBC, neaten up notes, started project 0
 2. try to finish project 0
 3. project 0
+
+
+## Wednesday, 9/8
+
+#### Nick Knapp
+1. Worked on project 0
+2. Work on project 0 and SQL assignment
+3. project 0 database foreign key error
+
+#### Abraham Diallo
+- not present
+
+#### Shailendra Nain
+1. tables, assignment
+2. Work on assignment.
+3. None.
+
+#### Andy Xue
+1. Worked on project 0
+2. Work on project 0
+3. None.
+
+#### That Ton
+1. worked on project 0
+2. work on project 0
+3. none.
+
+#### Bannon Smith
+1. worked on project 0
+2. project 0
+3. none
+
+#### Dylan Wilson
+1. worked on project 0, studied interfaces and abstract classes
+2. work on project 0, study SQL
+3. none
+
+#### SaBrittany Angelle
+- not present
