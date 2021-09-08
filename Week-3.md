@@ -83,4 +83,6 @@
 3. none
 
 #### SaBrittany Angelle
-- not present
+1. worked on project 0
+2. will work on project 0
+3. project 0
