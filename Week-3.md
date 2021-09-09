@@ -86,3 +86,43 @@
 1. worked on project 0
 2. will work on project 0
 3. project 0
+
+## Thursday, 9/9
+
+#### Nick Knapp
+1. Worked on project 0
+2. Finish project 0
+3. None
+
+#### Abraham Diallo
+- not present
+
+#### Shailendra Nain
+1. Worked on project 0
+2. Read over the codes
+3. None
+
+#### Andy Xue
+1. Worked on project 0, implemented features
+2. Work on project 0, implement more features
+3. none
+
+#### That Ton
+1. project 0
+2. work on project 0
+3. none
+
+#### Bannon Smith
+1. work on project 0
+2. work on project 0, do one algorithm
+3. none
+
+#### Dylan Wilson
+1. work on project 0
+2. work on project 0, joins
+3. none
+
+#### SaBrittany Angelle
+1. changed topic of project 0
+2. create a custom exception, connect intelliJ to DBeaver
+3. getting code to run
