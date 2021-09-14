@@ -38,3 +38,36 @@
 
 #### SaBrittany Angelle
  - not present
+
+## Tuesday, 9/14
+
+#### Nick Knapp
+1. Worked on project 0
+2. Finish project 0, 'research' topics in assignment folder
+3. None
+
+#### Shailendra Nain
+1. Worked on project 0
+2. Work on project 0
+3. None
+
+#### Andy Xue
+1. Worked on project 0
+2. Finish project 0
+3. None
+
+#### That Ton
+1. worked on project 0
+2. Finish project 0
+3. None
+
+#### Bannon Smith
+- not present
+
+#### Dylan Wilson
+1. worked on project 0
+2. work on project 0
+3. repository methods
+
+#### SaBrittany Angelle
+ - not present
