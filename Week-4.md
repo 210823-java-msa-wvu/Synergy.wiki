@@ -72,7 +72,7 @@
 #### SaBrittany Angelle
  - not present
 
-##Wednesday, 9/15
+## Wednesday, 9/15
 - no standups, project 0 presentations
 
 ## Thursday, 9/16
