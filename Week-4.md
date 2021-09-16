@@ -71,3 +71,39 @@
 
 #### SaBrittany Angelle
  - not present
+
+##Wednesday, 9/15
+- no standups, project 0 presentations
+
+## Thursday, 9/16
+
+#### Nick Knapp
+1. studied servlets
+2. work on assignments in assignment folder
+3. None
+
+#### Shailendra Nain
+1. slept
+2. Work on servlets, exceptions, SQL joins
+3. stuck on exceptions
+
+#### Andy Xue
+1. servlets
+2. smart tomcat, servlets
+3. None
+
+#### That Ton
+1. created flash cards for servlets
+2. take notes
+3. None
+
+#### Bannon Smith
+- not present
+
+#### Dylan Wilson
+1. worked on servlets, smart tomcat
+2. work on project 0
+3. none
+
+#### SaBrittany Angelle
+ - not present
