@@ -107,3 +107,35 @@
 
 #### SaBrittany Angelle
  - not present
+
+
+## Friday, 9/17
+
+#### Nick Knapp
+1. studied Java
+2. work on assignments in assignment folder
+3. None
+
+#### Shailendra Nain
+1. servlets
+2. Java
+3. None
+
+#### Andy Xue
+1. Java, servlets
+2. servlets, prepare for 1-on-1 and QC
+3. None
+
+#### That Ton
+1. created flash cards for access modifiers, wrapper classes, object class, serialization
+2. research assignment repo
+3. None
+
+#### Bannon Smith
+- not present
+
+#### Dylan Wilson
+- not present
+
+#### SaBrittany Angelle
+- not present
