@@ -131,11 +131,13 @@
 2. research assignment repo
 3. None
 
-#### Bannon Smith
-- not present
-
 #### Dylan Wilson
-- not present
+1. servlets
+2. prepare for QC
+3. None
 
 #### SaBrittany Angelle
+- not present
+
+#### Bannon Smith
 - not present
