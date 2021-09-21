@@ -30,3 +30,29 @@
 2. prepare for QC
 3. none
 
+## Tuesday, 9/21
+
+### Andy Xue
+1. prepared for QC: shadowing
+2. start project 1
+3. none
+
+### Shailendra Nain
+1. prepare for QC
+2. work on database for project 1
+3. None
+
+### Dylan Wilson
+1. prepared for QC
+2. models for project 1
+3. none
+
+### That Ton
+1. prepared for QC: Java, HTML, CSS
+2. start project 1
+3. none
+
+### Nick Knapp
+1. prepared for the QC
+2. start project 1
+3. none
