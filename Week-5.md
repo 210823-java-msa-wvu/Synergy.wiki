@@ -60,12 +60,14 @@
 ## Wednesday, 9/22
 
 ### Andy Xue
-- not present
+1. reviewed project 1, studied servlets
+2. work on project 1
+3. none
 
 ### Shailendra Nain
 1. worked on database for project 1
 2. work on "yesterday's stuff"
-3. None
+3. none
 
 ### Dylan Wilson
 1. JavaScript, reviewed project 1
