@@ -56,3 +56,26 @@
 1. prepared for the QC
 2. start project 1
 3. none
+
+## Wednesday, 9/22
+
+### Andy Xue
+- not present
+
+### Shailendra Nain
+1. worked on database for project 1
+2. work on "yesterday's stuff"
+3. None
+
+### Dylan Wilson
+- not present
+
+### That Ton
+1. worked on project 1 database
+2. continue project 1, take notes
+3. none
+
+### Nick Knapp
+1. reviewed questions from QC
+2. start project 1
+3. none
