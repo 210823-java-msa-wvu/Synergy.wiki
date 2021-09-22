@@ -68,7 +68,9 @@
 3. None
 
 ### Dylan Wilson
-- not present
+1. JavaScript, reviewed project 1
+2. start building project 1
+3. none
 
 ### That Ton
 1. worked on project 1 database
