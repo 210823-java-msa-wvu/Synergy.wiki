@@ -83,3 +83,30 @@
 1. reviewed questions from QC
 2. start project 1
 3. none
+
+## Thursday, 9/23
+
+### Andy Xue
+1. set up project 1, reviewed Jackson library, JSON, servlets
+2. review, project 1 tables and models
+3. none
+
+### Shailendra Nain
+1. reviewed servlets
+2. work on project 1
+3. was "not feeling well" yesterday
+
+### Dylan Wilson
+1. models and tables for project 1
+2. work on project 1
+3. none
+
+### That Ton
+1. AJAX
+2. work on project 1
+3. none
+
+### Nick Knapp
+1. designed tables for project 1 database
+2. implement project 1 database in DBeaver, start project 1 servlets
+3. none
