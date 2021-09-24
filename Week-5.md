@@ -110,3 +110,31 @@
 1. designed tables for project 1 database
 2. implement project 1 database in DBeaver, start project 1 servlets
 3. none
+
+
+## Friday, 9/24
+
+### Andy Xue
+1. added models to project 1
+2. work on project 1, study for quiz and QC
+3. none
+
+### Shailendra Nain
+1. Fetch API, project 1 models
+2. work on project 1
+3. none
+
+### Dylan Wilson
+1. reviewed this week's topics
+2. work on project 1, review topics
+3. none
+
+### That Ton
+1. worked on project 1 database, fetch API
+2. work on project 1
+3. none
+
+### Nick Knapp
+1. created project 1 tables, worked on setup for project 1 in IntelliJ
+2. add records to tables in DBeaver, repository layer/classes
+3. none
