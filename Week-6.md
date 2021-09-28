@@ -1,0 +1,35 @@
+# Standup
+
+1. What did you accomplish yesterday?
+2. What are you going to accomplish today?
+3. What roadblocks are you facing?
+
+## Monday, 9/27
+- no standup
+
+## Tuesday, 9/28
+
+### Nick Knapp
+1. studied RevaturePro topics, Java practice coding assessment
+2. study library servlet app, finish database for project 1, review topics from Monday's quiz
+3. "solve the riddle" 
+
+### Andy Xue
+1. installed Docker
+2. work on project 1, study library servlet app
+3. time management
+
+### Dylan Wilson
+1. installed Docker, studied JavaScript and LibraryServlet
+2. work on project 1
+3. none
+
+### Shailendra Nain
+1. installed Docker, index page and changes in project 1 database
+2. work on project 1
+3. none
+
+### That Ton
+1. studied JavaScript and Servlets
+2. work on project 1, try to understand LibraryServlet
+3. none
