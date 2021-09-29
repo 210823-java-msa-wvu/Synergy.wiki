@@ -33,3 +33,30 @@
 1. studied JavaScript and Servlets
 2. work on project 1, try to understand LibraryServlet
 3. none
+
+## Tuesday, 9/29
+
+### Nick Knapp
+1. nothing
+2. use Hibernate
+3. none
+
+### Andy Xue
+1. nothing
+2. research everything, watch recordings to work on project 1
+3. none
+
+### Dylan Wilson
+1. reviewed example
+2. work on project 1
+3. none
+
+### Shailendra Nain
+1. login page
+2. work on project 1
+3. JSON error
+
+### That Ton
+1. watched servlet recordings
+2. work on project 1
+3. sending requests from front end to back end
