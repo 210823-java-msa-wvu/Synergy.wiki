@@ -34,7 +34,7 @@
 2. work on project 1, try to understand LibraryServlet
 3. none
 
-## Tuesday, 9/29
+## Wednesday, 9/29
 
 ### Nick Knapp
 1. nothing
@@ -60,3 +60,31 @@
 1. watched servlet recordings
 2. work on project 1
 3. sending requests from front end to back end
+
+## Thursday, 9/30
+
+### Nick Knapp
+1. finished tables, added records, JS and HTML for project 1
+2. add Hibernate and servlets
+3. none
+
+### Andy Xue
+1. project 1, studied LibraryServlet
+2. project 1
+3. login function, connecting to database
+
+### Dylan Wilson
+1. project 1 HTML and CSS
+2. work on project 1
+3. implementing business logic
+
+### Shailendra Nain
+1. project 1 login function
+2. work on project 1, use Hibernate
+3. none
+
+### That Ton
+1. worked on project 1, database, JSON
+2. figure out login function
+3. login function
+
