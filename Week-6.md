@@ -88,3 +88,31 @@
 2. figure out login function
 3. login function
 
+## Friday, 10/1
+
+### Nick Knapp
+1. finished Hibernate portion of project 1, worked on servlets and controllers, some JS and HTML
+2. get app to work, work on servlets and controllers
+3. figuring out URLs
+
+### Andy Xue
+1. project 1 tables, models
+2. project 1 controllers
+3. understanding everything
+
+### Dylan Wilson
+1. project 1 tables and HTML, studied fetch API and AJAX
+2. work on project 1
+3. connecting back end to front end
+
+### Shailendra Nain
+1. login function
+2. work on project 1, learn more about servlets, cookies and sessions
+3. understand forms redirection, cookies and sessions
+
+### That Ton
+1. worked on project 1, login function
+2. work on project 1
+3. backend-frontend communication
+
+
