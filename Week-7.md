@@ -7,7 +7,7 @@
 
 ### Nick Knapp
 1. Studied for quiz and QC, got database connection and login function working
-2. finished required functionality for project 1
+2. finish required functionality for project 1
 3. none
 
 ### Andy Xue
@@ -29,3 +29,30 @@
 1. worked on project 1
 2. work on project 1
 3. error when requesting from database
+
+## Tuesday, 10/5/21
+
+### Nick Knapp
+1. worked on logging, creating a dropdown for events
+2. finish setting up requests, allow employees to view past requests, allow supervisors to view and approve requests
+3. setting up logging
+
+### Andy Xue
+1. worked on project 1, reviewed angular
+2. work on project 1
+3. none
+
+### Shailendra Nain
+1.  worked on project 1, refactored tables
+2.  work on project 1
+3.  associating a user ID with a form
+
+### Dylan Wilson
+1. implemented Hibernate and front end, studied angular
+2. work on project 1
+3. none
+
+### That Ton
+1. worked on project 1
+2. work on project 1
+3. cannot add reimbursement to database
