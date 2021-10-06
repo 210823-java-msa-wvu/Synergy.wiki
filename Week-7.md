@@ -56,3 +56,30 @@
 1. worked on project 1
 2. work on project 1
 3. cannot add reimbursement to database
+
+## Wednesday, 10/6/21
+
+### Nick Knapp
+1. Worked on some of everything of project 1, didn't get much done
+2. make some changes to project 1 tables, work on process for approving requests
+3. implementing logging, logging configuration file
+
+### Andy Xue
+1. worked on approval of reimbursement requests
+2. work on project 1, continue with approval features
+3. none
+
+### Shailendra Nain
+1.  worked on project 1
+2.  work on project 1
+3.  application form problem
+
+### Dylan Wilson
+1. implemented Hibernate and front controller design pattern
+2. work on project 1
+3. getting web page to show up
+
+### That Ton
+1. worked on project 1, pulling multiple records from database and posting to web page
+2. work on project 1
+3. none
