@@ -83,3 +83,30 @@
 1. worked on project 1, pulling multiple records from database and posting to web page
 2. work on project 1
 3. none
+
+## Thursday, 10/7/21
+
+### Nick Knapp
+1. Worked on getting reimbursement requests and events from database, started implementing cookies
+2. finish reimbursement request and event retrieval from database
+3. implementing logging, logging configuration file
+
+### Andy Xue
+1. worked on project 1 sign in function and getting management approval
+2. finish implementing management approval
+3. none
+
+### Shailendra Nain
+1.  worked on project 1
+2.  work on project 1
+3.  application form problem
+
+### Dylan Wilson
+1. got a webpage to work 
+2. work on project 1
+3. HibernateUtil 
+
+### That Ton
+1. worked on project 1, improved code
+2. work on manager function
+3. none
