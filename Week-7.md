@@ -110,3 +110,30 @@
 1. worked on project 1, improved code
 2. work on manager function
 3. none
+
+## Friday, 10/8
+
+### Nick Knapp
+1. Implemented logging, Worked on getting past reimbursements from database using cookies
+2. finish project, prepare for QC
+3. none
+
+### Andy Xue
+1. worked on project 1: made changes to a model
+2. Benefits coordinator approving reimbursement requests, finish project
+3. none
+
+### Shailendra Nain
+1.  worked on form, completed user application
+2.  finish project 1
+3.  none
+
+### Dylan Wilson
+1. worked on project 1
+2. finish project 1
+3. unable to create new requests
+
+### That Ton
+1. worked on project 1, improved user interface
+2. work on user interface
+3. update function
