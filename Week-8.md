@@ -29,4 +29,8 @@
 2. QC
 3. project 1 roadblocks
 
+### Andy Xue
+1. Studied for quiz
+2. Study for QC
+3. none
 
